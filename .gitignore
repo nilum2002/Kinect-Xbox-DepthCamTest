@@ -1,0 +1,13 @@
+# Kinect / OpenNI recordings
+*.xed
+
+# 3D assets & scans
+*.obj
+*.mtl
+*.stl
+*.png
+*.jpg
+
+# Installers / binaries
+*.exe
+*.zip
